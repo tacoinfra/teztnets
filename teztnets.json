@@ -209,11 +209,11 @@
       }
     },
     "description": "A testnet that restarts every Wednesday launched from tezos/tezos master branch. It runs Next for 4 cycles then upgrades to proto Alpha.",
-    "docker_build": "tezos/tezos:master_9eebd7d7_20261110180529",
+    "docker_build": "tezos/tezos:master_932c2374_20261110212933",
     "evm_proxy_urls": [],
     "faucet": true,
     "faucet_url": "https://faucet.weeklynet-2026-11-11.teztnets.com",
-    "git_ref": "9eebd7d7",
+    "git_ref": "932c2374",
     "human_name": "Weeklynet",
     "indexers": [],
     "masked_from_main_page": false,

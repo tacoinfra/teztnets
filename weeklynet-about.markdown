@@ -10,7 +10,7 @@ A testnet that restarts every Wednesday launched from tezos/tezos master branch.
 |-------|---------------------|
 | Public RPC endpoints | [https://rpc.weeklynet-2026-11-11.teztnets.com](https://rpc.weeklynet-2026-11-11.teztnets.com/chains/main/chain_id)<br/> |
 | Full network name | `TEZOS-WEEKLYNET-2026-11-11T00:00:00.000Z` |
-| Tezos docker build | [tezos/tezos:master_9eebd7d7_20261110180529](https://hub.docker.com/r/tezos/tezos/tags?page=1&ordering=last_updated&name=master_9eebd7d7_20261110180529) |
+| Tezos docker build | [tezos/tezos:master_932c2374_20261110212933](https://hub.docker.com/r/tezos/tezos/tags?page=1&ordering=last_updated&name=master_932c2374_20261110212933) |
 | Activated on | 2026-11-11T00:00:00.000Z |
 | Rolling Snapshot | [Weeklynet snapshot](https://snapshots.tzinit.org/weeklynet/rolling) |
 | Faucet | [Weeklynet faucet](https://faucet.weeklynet-2026-11-11.teztnets.com) |
@@ -30,7 +30,7 @@ A testnet that restarts every Wednesday launched from tezos/tezos master branch.
 To join Weeklynet with docker, open a shell in the container:
 
 ```
-docker run -it --entrypoint=/bin/sh tezos/tezos:master_9eebd7d7_20261110180529
+docker run -it --entrypoint=/bin/sh tezos/tezos:master_932c2374_20261110212933
 ```
 
 
@@ -42,7 +42,7 @@ docker run -it --entrypoint=/bin/sh tezos/tezos:master_9eebd7d7_20261110180529
 cd
 git clone git@gitlab.com:tezos/tezos.git
 cd tezos
-git checkout 9eebd7d7
+git checkout 932c2374
 opam init # if this is your first time using OPAM
 make build-deps
 eval $(opam env)
