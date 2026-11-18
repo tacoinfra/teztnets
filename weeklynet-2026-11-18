@@ -1,20 +1,20 @@
 {
-  "chain_name": "TEZOS-WEEKLYNET-2026-11-11T00:00:00.000Z",
+  "chain_name": "TEZOS-WEEKLYNET-2026-11-18T00:00:00.000Z",
   "dal_config": {
     "activated": true,
     "bootstrap_peers": [
-      "dal.weeklynet-2026-11-11.teztnets.com:11732",
-      "weeklynet-2026-11-11.bootstrap.dal.nomadic-labs.com:11732"
+      "dal.weeklynet-2026-11-18.teztnets.com:11732",
+      "weeklynet-2026-11-18.bootstrap.dal.nomadic-labs.com:11732"
     ]
   },
   "default_bootstrap_peers": [
-    "weeklynet-2026-11-11.teztnets.com",
+    "weeklynet-2026-11-18.teztnets.com",
     "weeklynet.tzinit.org"
   ],
   "genesis": {
-    "block": "BKw7huZ9bRGWE9wqxLoNHxQ4hpsz1xj1kzsuwsKgzd7HUpw5585",
+    "block": "BLY5k6wBA1f6DxiMJJivBS4Vz9YuTQztGhqHN7JAC6gXJgZzX4Q",
     "protocol": "Ps9mPmXaRzmzk35gbAYNCAw6UXdE2qoABTHbN2oEEc1qM7CwT9P",
-    "timestamp": "2026-11-11T00:00:00.000Z"
+    "timestamp": "2026-11-18T00:00:00.000Z"
   },
   "genesis_parameters": {
     "values": {
