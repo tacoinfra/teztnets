@@ -225,6 +225,44 @@ new TezosFaucet(
 
 // END of U
 
+// Ushuaia2
+//
+/*
+const ushuaia2net_chain = new TezosChain(
+  {
+    category: protocolCategory,
+    humanName: "Ushuaia2net",
+    description: "Test Chain for Ushuaia2 protocol proposal",
+    activationBucket: activationBucket,
+    helmValuesFile: "networks/ushuaia2net/values.yaml",
+    bakingPrivateKey: private_teztnets_baking_key,
+    bootstrapPeers: ["ushuaia2net.tzinit.org"],
+    rpcUrls: [],
+    indexers: [],
+    chartRepoVersion: "8.0.3",
+    networkStakes: true,
+//    alias: "currentnet", // Add alias
+  },
+  provider,
+);
+/*
+new TezosFaucet(
+  ushuaia2net_chain.name,
+  {
+    namespace: ushuaia2net_chain.namespace,
+    humanName: "Ushuaia2net",
+    helmValuesFile: "networks/ushuaia2net/faucet_values.yaml",
+    faucetPrivateKey: faucetPrivateKey,
+    faucetRecaptchaSiteKey: faucetRecaptchaSiteKey,
+    faucetRecaptchaSecretKey: faucetRecaptchaSecretKey,
+    chartRepoVersion: "8.0.2",
+//    alias: "currentnet", // Add alias
+  },
+  provider,
+);
+*/
+// END of U2
+
 // GNET
 //
 /*
@@ -452,6 +490,7 @@ function getTeztnets(chains: TezosChain[]): object {
 
 export const networks = {
   ...getNetworks([ushuaianet_chain]),
+//  ...getNetworks([ushuaia2net_chain]),
   ...getNetworks([bakingnet_chain]),
   ...getNetworks([snet_chain]),
   ...getNetworks([weeklynet_chain]),
@@ -482,6 +521,7 @@ const mainnetMetadata = {
 
 export const teztnets = {
   ...getTeztnets([ushuaianet_chain]),
+// ...getTeztnets([ushuaia2net_chain]),
   ...getTeztnets([bakingnet_chain]),
   ...getTeztnets([snet_chain]),
   ...getTeztnets([weeklynet_chain]),
