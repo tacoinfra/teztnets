@@ -256,7 +256,7 @@ snapshot_url: null
 faucet_url: null
 
 images:
-  octez: tezos/tezos:octez-v25.3
+  octez: tezos/tezos:octez-v26.0
 
 serviceMonitor:
   enabled: true
