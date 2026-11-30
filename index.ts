@@ -227,12 +227,11 @@ new TezosFaucet(
 
 // Ushuaia2
 //
-/*
 const ushuaia2net_chain = new TezosChain(
   {
     category: protocolCategory,
     humanName: "Ushuaia2net",
-    description: "Test Chain for Ushuaia2 protocol proposal",
+    description: "Temporary Test Chain for Ushuaia2",
     activationBucket: activationBucket,
     helmValuesFile: "networks/ushuaia2net/values.yaml",
     bakingPrivateKey: private_teztnets_baking_key,
