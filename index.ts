@@ -240,6 +240,7 @@ const ushuaia2net_chain = new TezosChain(
     indexers: [],
     chartRepoVersion: "8.0.3",
     networkStakes: true,
+    hideSnapshot: true,
 //    alias: "currentnet", // Add alias
   },
   provider,
