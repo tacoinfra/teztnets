@@ -1,5 +1,5 @@
 images:
-  tezosFaucet: ghcr.io/tacoinfra/tezos-faucet:3.1.0
+  tezosFaucet: ghcr.io/tacoinfra/tezos-faucet:3.1.1
   tezosFaucetBackend: ghcr.io/tacoinfra/tezos-faucet-backend:3.0.5
 
 
