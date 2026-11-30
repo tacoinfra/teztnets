@@ -24,7 +24,7 @@ These test networks are deployed specifically to test individual Tezos protocols
 
 | | Activated on | Faucet | Rolling Snapshot |
 |-------|---------------------|--|-----|
-| [Ushuaia2net](/ushuaia2net-about) | `2026-11-27` |  [Faucet](https://faucet.ushuaia2net.teztnets.com) |  [Snapshot](https://snapshots.tzinit.org/ushuaia2net/rolling) |
+| [Ushuaia2net](/ushuaia2net-about) | `2026-11-27` |  [Faucet](https://faucet.ushuaia2net.teztnets.com) | |
 | [Ushuaianet](/ushuaianet-about) | `2026-04-21` |  [Faucet](https://faucet.ushuaianet.teztnets.com) |  [Snapshot](https://snapshots.tzinit.org/ushuaianet/rolling) |
 
 

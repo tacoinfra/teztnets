@@ -189,8 +189,8 @@
     "rpc_urls": [
       "https://rpc.ushuaia2net.teztnets.com"
     ],
-    "snapshot": true,
-    "snapshot_url": "https://snapshots.tzinit.org/ushuaia2net/rolling",
+    "snapshot": false,
+    "snapshot_url": "",
     "activated_on": "2026-11-27"
   },
   "ushuaianet": {

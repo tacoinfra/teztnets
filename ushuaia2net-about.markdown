@@ -12,7 +12,6 @@ Temporary Test Chain for Ushuaia2
 | Full network name | `TEZOS_USHUAIA2NET_2026-11-27T12:00:00Z` |
 | Tezos docker build | [tezos/tezos:octez-v26.0](https://hub.docker.com/r/tezos/tezos/tags?page=1&ordering=last_updated&name=octez-v26.0) |
 | Activated on | 2026-11-27T12:00:00Z |
-| Rolling Snapshot | [Ushuaia2net snapshot](https://snapshots.tzinit.org/ushuaia2net/rolling) |
 | Faucet | [Ushuaia2net faucet](https://faucet.ushuaia2net.teztnets.com) |
 
 
@@ -59,13 +58,6 @@ octez-node config init --network https://teztnets.com/ushuaia2net
 
 ```
 
-
-### Recover from a snapshot
-
-```
-wget -O snapshot_file https://snapshots.tzinit.org/ushuaia2net/rolling
-octez-node snapshot import snapshot_file
-```
 
 
 ### Run the node
