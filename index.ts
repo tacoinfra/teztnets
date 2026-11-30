@@ -244,7 +244,6 @@ const ushuaia2net_chain = new TezosChain(
   },
   provider,
 );
-/*
 new TezosFaucet(
   ushuaia2net_chain.name,
   {
@@ -259,7 +258,6 @@ new TezosFaucet(
   },
   provider,
 );
-*/
 // END of U2
 
 // GNET
@@ -489,7 +487,7 @@ function getTeztnets(chains: TezosChain[]): object {
 
 export const networks = {
   ...getNetworks([ushuaianet_chain]),
-//  ...getNetworks([ushuaia2net_chain]),
+  ...getNetworks([ushuaia2net_chain]),
   ...getNetworks([bakingnet_chain]),
   ...getNetworks([snet_chain]),
   ...getNetworks([weeklynet_chain]),
@@ -520,7 +518,7 @@ const mainnetMetadata = {
 
 export const teztnets = {
   ...getTeztnets([ushuaianet_chain]),
-// ...getTeztnets([ushuaia2net_chain]),
+ ...getTeztnets([ushuaia2net_chain]),
   ...getTeztnets([bakingnet_chain]),
   ...getTeztnets([snet_chain]),
   ...getTeztnets([weeklynet_chain]),
