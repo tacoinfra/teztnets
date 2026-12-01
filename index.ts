@@ -98,6 +98,7 @@ const weeklynet_chain = new TezosChain(
     // chartPath: "networks/weeklynet/tezos-k8s", // point to a submodule, to run unreleased tezos-k8s code
     chartRepoVersion: "8.0.3", // point to a release of tezos-k8s. This should be the default state.
     bootstrapPeers: ["weeklynet.tzinit.org"],
+    hideDapp: true,
     //    alias: "weeklynet",
   },
   provider,
