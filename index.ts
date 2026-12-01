@@ -132,6 +132,7 @@ const snet_chain = new TezosChain(
     chartRepoVersion: "8.0.3",
     networkStakes: true,
     hideSnapshot: true,
+    hideDapp: true,
     hideFaucet: true,
     // rpcBlockDangerous: true, // block /config* and /network* RPC endpoints
   },
@@ -241,6 +242,7 @@ const ushuaia2net_chain = new TezosChain(
     chartRepoVersion: "8.0.3",
     networkStakes: true,
     hideSnapshot: true,
+    hideDapp: true,
 //    alias: "currentnet", // Add alias
   },
   provider,
@@ -418,6 +420,7 @@ interface NetworkInfo {
   faucet_url: string;
   faucet: boolean;
   snapshot_url: string;
+  dapp_url: string;
   snapshot: boolean;
   category: string;
   rpc_url: string;
@@ -448,6 +451,7 @@ function getTeztnets(chains: TezosChain[]): object {
       faucet_url: chain.params.hideFaucet ? '' : `https://faucet.${chain.name}.${domainNameCom}`,
       snapshot: !chain.params.hideSnapshot,
       snapshot_url: chain.params.hideSnapshot ? '': `https://snapshots.tzinit.org/${chain.snap}/rolling`,
+      dapp_url: chain.params.hideDapp ? '': `https://tezinvaders.xyz/${chain.snap}`,
       category: chain.params.category,
       rpc_url: chain.getRpcUrl(),
       rollup_urls: chain.getRollupUrls(),
