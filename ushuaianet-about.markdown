@@ -14,6 +14,7 @@ Test Chain for Ushuaia protocol proposal
 | Activated on | 2026-04-21T14:00:00Z |
 | Rolling Snapshot | [Ushuaianet snapshot](https://snapshots.tzinit.org/ushuaianet/rolling) |
 | Faucet | [Ushuaianet faucet](https://faucet.ushuaianet.teztnets.com) |
+| Test dApp | [Tezinvaders](https://tezinvaders.xyz/ushuaianet) |
 
 
 

@@ -15,6 +15,7 @@ We prefer that you don't test bakers on this network - please use bakingnet or o
 | Activated on | 2025-08-07T20:00:00Z |
 | Rolling Snapshot | [Shadownet snapshot](https://snapshots.tzinit.org/shadownet/rolling) |
 | Faucet | [Shadownet faucet](https://faucet.shadownet.teztnets.com) |
+| Test dApp | [Tezinvaders](https://tezinvaders.xyz/shadownet) |
 
 
 

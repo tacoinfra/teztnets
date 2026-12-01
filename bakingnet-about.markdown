@@ -16,6 +16,7 @@ For applications testing, you will be best off on shadownet.
 | Activated on | 2026-04-08T20:00:00Z |
 | Rolling Snapshot | [Bakingnet snapshot](https://snapshots.tzinit.org/bakingnet/rolling) |
 | Faucet | [Bakingnet faucet](https://faucet.bakingnet.teztnets.com) |
+| Test dApp | [Tezinvaders](https://tezinvaders.xyz/bakingnet) |
 
 
 
