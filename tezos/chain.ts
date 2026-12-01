@@ -25,6 +25,7 @@ export interface TezosParameters {
   readonly schedule?: string
   readonly networkStakes?: boolean
   readonly hideSnapshot?: boolean
+  readonly hideDapp?: boolean
   readonly hideFaucet?: boolean
   readonly rpcBlockDangerous?: boolean
 }
