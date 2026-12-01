@@ -14,6 +14,7 @@
         "rpc": "https://dal-attester-rpc.bakingnet.teztnets.com"
       }
     },
+    "dapp_url": "https://tezinvaders.xyz/bakingnet",
     "description": "A long-term test network for bakers. It will switch protocols approximately one week before mainnet.\nHowever we reserve the right to restart it if it breaks. Fingers crossed.\nFor applications testing, you will be best off on shadownet.",
     "docker_build": "tezos/tezos:octez-v26.0",
     "evm_proxy_urls": [],
@@ -50,6 +51,7 @@
         "rpc": "https://dal-attester-rpc.ushuaianet.teztnets.com"
       }
     },
+    "dapp_url": "https://tezinvaders.xyz/ushuaianet",
     "description": "Test Chain for Ushuaia protocol proposal",
     "docker_build": "tezos/tezos:octez-v26.0",
     "evm_proxy_urls": [],
@@ -103,6 +105,7 @@
         "rpc": "https://dal-attester-rpc.shadownet.teztnets.com"
       }
     },
+    "dapp_url": "https://tezinvaders.xyz/shadownet",
     "description": "A long-term test network for Tezos. It shadows mainnet. We will treat it as near production, switching it over to the next protocol shortly after mainnet.\nWe prefer that you don't test bakers on this network - please use bakingnet or one of the protocol networks.",
     "docker_build": "tezos/tezos:octez-v26.0",
     "evm_proxy_urls": [],
@@ -138,6 +141,7 @@
         "rpc": "https://dal-attester-rpc.snet.teztnets.com"
       }
     },
+    "dapp_url": "",
     "description": "A longer-term test network for stez testing.",
     "docker_build": "tezos/tezos:octez-v26.0",
     "evm_proxy_urls": [],
@@ -173,6 +177,7 @@
         "rpc": "https://dal-attester-rpc.ushuaia2net.teztnets.com"
       }
     },
+    "dapp_url": "",
     "description": "Temporary Test Chain for Ushuaia2",
     "docker_build": "tezos/tezos:octez-v26.0",
     "evm_proxy_urls": [],
@@ -208,6 +213,7 @@
         "rpc": "https://dal-attester-rpc.ushuaianet.teztnets.com"
       }
     },
+    "dapp_url": "https://tezinvaders.xyz/ushuaianet",
     "description": "Test Chain for Ushuaia protocol proposal",
     "docker_build": "tezos/tezos:octez-v26.0",
     "evm_proxy_urls": [],
@@ -243,6 +249,7 @@
         "rpc": "https://dal-attester-rpc.weeklynet-2026-11-25.teztnets.com"
       }
     },
+    "dapp_url": "",
     "description": "A testnet that restarts every Wednesday launched from tezos/tezos master branch. It runs Next for 4 cycles then upgrades to proto Alpha.",
     "docker_build": "tezos/tezos:master_0afc6940_20261124145028",
     "evm_proxy_urls": [],
