@@ -37,7 +37,7 @@ These test networks restart regularly and track the development of the master br
 
 | | Activated on | Faucet | Rolling Snapshot | Test dApp |
 |-------|---------------------|--|-----|----------|
-| [Weeklynet](/weeklynet-about) | `2026-11-25` |  [Faucet](https://faucet.weeklynet-2026-11-25.teztnets.com) |  [Snapshot](https://snapshots.tzinit.org/weeklynet/rolling) | |
+| [Weeklynet](/weeklynet-about) | `2026-12-02` |  [Faucet](https://faucet.weeklynet-2026-12-02.teztnets.com) |  [Snapshot](https://snapshots.tzinit.org/weeklynet/rolling) | |
 
 
 
