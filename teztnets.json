@@ -162,42 +162,6 @@
     "snapshot_url": "",
     "activated_on": "2026-08-14"
   },
-  "ushuaia2net": {
-    "category": "Protocol Teztnets",
-    "chain_name": "TEZOS_USHUAIA2NET_2026-11-27T12:00:00Z",
-    "dal_nodes": {
-      "dal-bootstrap": {
-        "humanName": "DAL Bootstrap",
-        "p2p": "dal.ushuaia2net.teztnets.com:11732",
-        "rpc": "https://dal-bootstrap-rpc.ushuaia2net.teztnets.com"
-      },
-      "dal-dal1": {
-        "humanName": "DAL Teztnets Attester",
-        "p2p": "dal1.ushuaia2net.teztnets.com:11732",
-        "rpc": "https://dal-attester-rpc.ushuaia2net.teztnets.com"
-      }
-    },
-    "dapp_url": "",
-    "description": "Temporary Test Chain for Ushuaia2",
-    "docker_build": "tezos/tezos:octez-v26.0",
-    "evm_proxy_urls": [],
-    "faucet": true,
-    "faucet_url": "https://faucet.ushuaia2net.teztnets.com",
-    "git_ref": "octez-v26.0",
-    "human_name": "Ushuaia2net",
-    "indexers": [],
-    "masked_from_main_page": false,
-    "network_stakes": true,
-    "network_url": "https://teztnets.com/ushuaia2net",
-    "rollup_urls": [],
-    "rpc_url": "https://rpc.ushuaia2net.teztnets.com",
-    "rpc_urls": [
-      "https://rpc.ushuaia2net.teztnets.com"
-    ],
-    "snapshot": false,
-    "snapshot_url": "",
-    "activated_on": "2026-11-27"
-  },
   "ushuaianet": {
     "category": "Protocol Teztnets",
     "chain_name": "TEZOS_USHUAIANET_2026-04-21T14:00:00Z",
