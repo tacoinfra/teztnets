@@ -227,43 +227,6 @@ new TezosFaucet(
 
 // END of U
 
-// Ushuaia2
-//
-const ushuaia2net_chain = new TezosChain(
-  {
-    category: protocolCategory,
-    humanName: "Ushuaia2net",
-    description: "Temporary Test Chain for Ushuaia2",
-    activationBucket: activationBucket,
-    helmValuesFile: "networks/ushuaia2net/values.yaml",
-    bakingPrivateKey: private_teztnets_baking_key,
-    bootstrapPeers: ["ushuaia2net.tzinit.org"],
-    rpcUrls: [],
-    indexers: [],
-    chartRepoVersion: "8.0.3",
-    networkStakes: true,
-    hideSnapshot: true,
-    hideDapp: true,
-//    alias: "currentnet", // Add alias
-  },
-  provider,
-);
-new TezosFaucet(
-  ushuaia2net_chain.name,
-  {
-    namespace: ushuaia2net_chain.namespace,
-    humanName: "Ushuaia2net",
-    helmValuesFile: "networks/ushuaia2net/faucet_values.yaml",
-    faucetPrivateKey: faucetPrivateKey,
-    faucetRecaptchaSiteKey: faucetRecaptchaSiteKey,
-    faucetRecaptchaSecretKey: faucetRecaptchaSecretKey,
-    chartRepoVersion: "8.0.2",
-//    alias: "currentnet", // Add alias
-  },
-  provider,
-);
-// END of U2
-
 // GNET
 //
 /*
