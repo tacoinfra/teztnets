@@ -234,7 +234,7 @@ const viennanet_chain = new TezosChain(
   {
     category: protocolCategory,
     humanName: "Viennanet",
-    description: "Test Chain for Vienna protocol proposal",
+    description: "Test Chain for Vienna protocol proposal (starts 18 Dec 2026)",
     activationBucket: activationBucket,
     helmValuesFile: "networks/viennanet/values.yaml",
     bakingPrivateKey: private_teztnets_baking_key,
@@ -497,7 +497,7 @@ export const networks = {
   ...getNetworks([snet_chain]),
   ...getNetworks([weeklynet_chain]),
   ...getNetworks([shadownet_chain]),
-//  ...getNetworks([gnet_chain]),
+  ...getNetworks([viennanet_chain]),
 };
 
 // We also add mainnet to the teztnets metadata.
@@ -527,7 +527,7 @@ export const teztnets = {
   ...getTeztnets([snet_chain]),
   ...getTeztnets([weeklynet_chain]),
   ...getTeztnets([shadownet_chain]),
-//  ...getTeztnets([gnet_chain]),
+  ...getTeztnets([viennanet_chain]),
   ...{ mainnet: mainnetMetadata },
 };
 
