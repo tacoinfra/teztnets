@@ -243,7 +243,7 @@ const viennanet_chain = new TezosChain(
     indexers: [],
     chartRepoVersion: "8.0.3",
     networkStakes: true,
-    alias: "currentnet", // Add alias
+    alias: "proposednet", // Add alias
   },
   provider,
 );
@@ -258,7 +258,7 @@ new TezosFaucet(
     faucetRecaptchaSiteKey: faucetRecaptchaSiteKey,
     faucetRecaptchaSecretKey: faucetRecaptchaSecretKey,
     chartRepoVersion: "8.0.2",
-    alias: "currentnet", // Add alias
+    alias: "proposednet", // Add alias
   },
   provider,
 );
