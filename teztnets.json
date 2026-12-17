@@ -90,6 +90,42 @@
       "https://rpc.tzbeta.net"
     ]
   },
+  "proposednet": {
+    "aliasOf": "viennanet",
+    "category": "Protocol Teztnets",
+    "chain_name": "TEZOS_VIENNANET_2026-12-17T17:00:00Z",
+    "dal_nodes": {
+      "dal-bootstrap": {
+        "humanName": "DAL Bootstrap",
+        "p2p": "dal.viennanet.teztnets.com:11732",
+        "rpc": "https://dal-bootstrap-rpc.viennanet.teztnets.com"
+      },
+      "dal-dal1": {
+        "humanName": "DAL Teztnets Attester",
+        "p2p": "dal1.viennanet.teztnets.com:11732",
+        "rpc": "https://dal-attester-rpc.viennanet.teztnets.com"
+      }
+    },
+    "dapp_url": "https://tezinvaders.xyz/viennanet",
+    "description": "Test Chain for Vienna protocol proposal (starts 18 Dec 2026)",
+    "docker_build": "tezos/tezos:octez-v26.0",
+    "evm_proxy_urls": [],
+    "faucet": true,
+    "faucet_url": "https://faucet.proposednet.teztnets.com",
+    "git_ref": "octez-v26.0",
+    "human_name": "Viennanet",
+    "indexers": [],
+    "masked_from_main_page": false,
+    "network_stakes": true,
+    "network_url": "https://teztnets.com/viennanet",
+    "rollup_urls": [],
+    "rpc_url": "https://rpc.proposednet.teztnets.com",
+    "rpc_urls": [
+      "https://rpc.viennanet.teztnets.com"
+    ],
+    "snapshot": true,
+    "snapshot_url": "https://snapshots.tzinit.org/viennanet/rolling"
+  },
   "shadownet": {
     "category": "Long-running Teztnets",
     "chain_name": "TEZOS_SHADOWNET_2025-08-07T20:00:00Z",
@@ -197,6 +233,42 @@
     "snapshot": true,
     "snapshot_url": "https://snapshots.tzinit.org/ushuaianet/rolling",
     "activated_on": "2026-04-21"
+  },
+  "viennanet": {
+    "category": "Protocol Teztnets",
+    "chain_name": "TEZOS_VIENNANET_2026-12-17T17:00:00Z",
+    "dal_nodes": {
+      "dal-bootstrap": {
+        "humanName": "DAL Bootstrap",
+        "p2p": "dal.viennanet.teztnets.com:11732",
+        "rpc": "https://dal-bootstrap-rpc.viennanet.teztnets.com"
+      },
+      "dal-dal1": {
+        "humanName": "DAL Teztnets Attester",
+        "p2p": "dal1.viennanet.teztnets.com:11732",
+        "rpc": "https://dal-attester-rpc.viennanet.teztnets.com"
+      }
+    },
+    "dapp_url": "https://tezinvaders.xyz/viennanet",
+    "description": "Test Chain for Vienna protocol proposal (starts 18 Dec 2026)",
+    "docker_build": "tezos/tezos:octez-v26.0",
+    "evm_proxy_urls": [],
+    "faucet": true,
+    "faucet_url": "https://faucet.viennanet.teztnets.com",
+    "git_ref": "octez-v26.0",
+    "human_name": "Viennanet",
+    "indexers": [],
+    "masked_from_main_page": false,
+    "network_stakes": true,
+    "network_url": "https://teztnets.com/viennanet",
+    "rollup_urls": [],
+    "rpc_url": "https://rpc.viennanet.teztnets.com",
+    "rpc_urls": [
+      "https://rpc.viennanet.teztnets.com"
+    ],
+    "snapshot": true,
+    "snapshot_url": "https://snapshots.tzinit.org/viennanet/rolling",
+    "activated_on": "2026-12-17"
   },
   "weeklynet-2026-12-16": {
     "category": "Periodic/Internal Teztnets",

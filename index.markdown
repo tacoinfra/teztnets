@@ -25,6 +25,7 @@ These test networks are deployed specifically to test individual Tezos protocols
 | | Activated on | Faucet | Snapshot | Test dApp |
 |-------|---------------------|--|---|-------|
 | [Ushuaianet](/ushuaianet-about) | `2026-04-21` |  [Faucet](https://faucet.ushuaianet.teztnets.com) |  [Rolling](https://snapshots.tzinit.org/ushuaianet/rolling) |  [Tezinvaders]( https://tezinvaders.xyz/ushuaianet) |
+| [Viennanet](/viennanet-about) | `2026-12-17` |  [Faucet](https://faucet.viennanet.teztnets.com) |  [Rolling](https://snapshots.tzinit.org/viennanet/rolling) |  [Tezinvaders]( https://tezinvaders.xyz/viennanet) |
 
 
 
