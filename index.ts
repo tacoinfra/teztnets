@@ -227,6 +227,43 @@ new TezosFaucet(
 
 // END of U
 
+// Vienna
+//
+
+const viennanet_chain = new TezosChain(
+  {
+    category: protocolCategory,
+    humanName: "Viennanet",
+    description: "Test Chain for Vienna protocol proposal",
+    activationBucket: activationBucket,
+    helmValuesFile: "networks/viennanet/values.yaml",
+    bakingPrivateKey: private_teztnets_baking_key,
+    bootstrapPeers: ["viennanet.tzinit.org"],
+    rpcUrls: [],
+    indexers: [],
+    chartRepoVersion: "8.0.3",
+    networkStakes: true,
+    alias: "currentnet", // Add alias
+  },
+  provider,
+);
+
+new TezosFaucet(
+  viennanet_chain.name,
+  {
+    namespace: viennanet_chain.namespace,
+    humanName: "Viennanet",
+    helmValuesFile: "networks/viennanet/faucet_values.yaml",
+    faucetPrivateKey: faucetPrivateKey,
+    faucetRecaptchaSiteKey: faucetRecaptchaSiteKey,
+    faucetRecaptchaSecretKey: faucetRecaptchaSecretKey,
+    chartRepoVersion: "8.0.2",
+    alias: "currentnet", // Add alias
+  },
+  provider,
+);
+
+
 // GNET
 //
 /*
