@@ -1,6 +1,6 @@
 images:
-  tezosFaucet: ghcr.io/tacoinfra/tezos-faucet:3.1.2
-  tezosFaucetBackend: ghcr.io/tacoinfra/tezos-faucet-backend:3.0.5
+  tezosFaucet: ghcr.io/tacoinfra/tezos-faucet:3.2.0
+  tezosFaucetBackend: ghcr.io/tacoinfra/tezos-faucet-backend:3.1.0
 
 
 # Frontend app configuration. You can optionally deploy only the faucet backend.
