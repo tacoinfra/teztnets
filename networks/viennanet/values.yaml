@@ -232,7 +232,7 @@ archive_tarball_url: null
 snapshot_source: null
 
 images:
-  octez: tezos/tezos:octez-v26.0
+  octez: tezos/tezos:master_3d6595f6_20261218081824
 
 votes:
   liquidity_baking_toggle_vote: "pass"
