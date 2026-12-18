@@ -414,6 +414,21 @@ location ~ ^/(config|network) {
       ...chartParams,
       namespace: this.namespace.metadata.name,
       values: this.tezosHelmValues,
+      transformations: [
+        // StatefulSets in the cluster carry fields (e.g. volumeClaimTemplates,
+        // env fieldRef) owned by a stale server-side-apply field manager
+        // ("pulumi-kubernetes-<suffix>") from an earlier deploy. Force Pulumi to
+        // take over ownership instead of failing with an SSA field conflict.
+        (obj: any) => {
+          if (obj.apiVersion === "apps/v1" && obj.kind === "StatefulSet") {
+            obj.metadata = obj.metadata || {};
+            obj.metadata.annotations = {
+              ...(obj.metadata.annotations || {}),
+              "pulumi.com/patchForce": "true",
+            };
+          }
+        },
+      ],
     }
     new k8s.helm.v3.Chart(
       name,

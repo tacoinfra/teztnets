@@ -1,9 +1,9 @@
 node_config_network:
   activation_account_name: teztnetsbaker
-  chain_name: TEZOS_SNET_2026-08-14T11:00:00Z
+  chain_name: TEZOS_SNET_2026-12-18T11:00:00Z
   genesis:
     protocol: Ps9mPmXaRzmzk35gbAYNCAw6UXdE2qoABTHbN2oEEc1qM7CwT9P
-    timestamp: "2026-08-14T11:00:00Z"
+    timestamp: "2026-12-18T11:00:00Z"
 #  user_activated_upgrades:
 #    - level: 1600
 #      replacement_protocol: ProtoALphaALphaALphaALphaALphaALphaALphaALphaDdp3zK
@@ -11,7 +11,7 @@ node_config_network:
     activated: true
 
 # activation:
-#   protocol_hash: PsUshuai9QapM5TGj1JpuVGkdxz5GykdnEvS6Rh8SUVrARvZLCY
+#   protocol_hash: PtUSHuaiA2pg9vB3Lruk6qkuvu55J41qxECxUuNRXj3HDFmykQy
 #   protocol_parameters:
 #     all_bakers_attest_activation_threshold:
 #       numerator: 1
@@ -143,7 +143,7 @@ node_config_network:
 #     zk_rollup_origination_size: 4000
 #     zk_rollup_min_pending_to_process: 10
 #     zk_rollup_max_ticket_payload_size: 2048
-
+#
 #     native_contracts_enable: true                 # new in Ushuaia — override: true for testnet dogfooding (false on mainnet)
 #     swrr_new_baker_lottery_enable: false          # new in Ushuaia — kept false, still experimental even in sandbox/test
 #     tz5_account_enable: true                      # new in Ushuaia — override: true for testnet dogfooding (false on mainnet)
@@ -288,4 +288,9 @@ accounts:
     # tz1a4GT7THHaGDiTxgXoatDWcZfJ5j29z5RC
     key: edpkvGYHoY5kwq13Ak6r4fLa1GGSHKJZVe7xJFV6ZgHwdZeaHy3WZj
     bootstrap_balance: "200000000000000"
+    is_bootstrap_baker_account: false
+  unclekevin:
+    # Mr M
+    key: edpkuaZgr1NSnqJz9a8LxoivM5swGaukeQb1j2YHCuX6UMbAsZX6qW
+    bootstrap_balance: "5000000000"
     is_bootstrap_baker_account: false
