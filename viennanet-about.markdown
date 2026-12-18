@@ -10,7 +10,7 @@ Test Chain for Vienna protocol proposal (starts 18 Dec 2026)
 |-------|---------------------|
 | Public RPC endpoints | [https://rpc.viennanet.teztnets.com](https://rpc.viennanet.teztnets.com/chains/main/chain_id)<br/> |
 | Full network name | `TEZOS_VIENNANET_2026-12-17T17:00:00Z` |
-| Tezos docker build | [tezos/tezos:octez-v26.0](https://hub.docker.com/r/tezos/tezos/tags?page=1&ordering=last_updated&name=octez-v26.0) |
+| Tezos docker build | [tezos/tezos:master_3d6595f6_20261218081824](https://hub.docker.com/r/tezos/tezos/tags?page=1&ordering=last_updated&name=master_3d6595f6_20261218081824) |
 | Activated on | 2026-12-17T17:00:00Z |
 | Rolling Snapshot | [Viennanet snapshot](https://snapshots.tzinit.org/viennanet/rolling) |
 | Faucet | [Viennanet faucet](https://faucet.viennanet.teztnets.com) |
@@ -31,7 +31,7 @@ Test Chain for Vienna protocol proposal (starts 18 Dec 2026)
 To join Viennanet with docker, open a shell in the container:
 
 ```
-docker run -it --entrypoint=/bin/sh tezos/tezos:octez-v26.0
+docker run -it --entrypoint=/bin/sh tezos/tezos:master_3d6595f6_20261218081824
 ```
 
 
@@ -43,7 +43,7 @@ docker run -it --entrypoint=/bin/sh tezos/tezos:octez-v26.0
 cd
 git clone git@gitlab.com:tezos/tezos.git
 cd tezos
-git checkout octez-v26.0
+git checkout 3d6595f6
 opam init # if this is your first time using OPAM
 make build-deps
 eval $(opam env)
