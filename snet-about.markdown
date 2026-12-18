@@ -9,9 +9,9 @@ A longer-term test network for stez testing.
 | | |
 |-------|---------------------|
 | Public RPC endpoints | [https://rpc.snet.teztnets.com](https://rpc.snet.teztnets.com/chains/main/chain_id)<br/> |
-| Full network name | `TEZOS_SNET_2026-08-14T11:00:00Z` |
-| Tezos docker build | [tezos/tezos:octez-v26.0](https://hub.docker.com/r/tezos/tezos/tags?page=1&ordering=last_updated&name=octez-v26.0) |
-| Activated on | 2026-08-14T11:00:00Z |
+| Full network name | `TEZOS_SNET_2026-12-18T11:00:00Z` |
+| Tezos docker build | [tezos/tezos:octez-v26.1](https://hub.docker.com/r/tezos/tezos/tags?page=1&ordering=last_updated&name=octez-v26.1) |
+| Activated on | 2026-12-18T11:00:00Z |
 
 
 
@@ -28,7 +28,7 @@ A longer-term test network for stez testing.
 To join Snet with docker, open a shell in the container:
 
 ```
-docker run -it --entrypoint=/bin/sh tezos/tezos:octez-v26.0
+docker run -it --entrypoint=/bin/sh tezos/tezos:octez-v26.1
 ```
 
 
@@ -40,7 +40,7 @@ docker run -it --entrypoint=/bin/sh tezos/tezos:octez-v26.0
 cd
 git clone git@gitlab.com:tezos/tezos.git
 cd tezos
-git checkout octez-v26.0
+git checkout octez-v26.1
 opam init # if this is your first time using OPAM
 make build-deps
 eval $(opam env)
