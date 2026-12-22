@@ -273,7 +273,7 @@ accounts:
     # tz1WLNVBKmPWEMdXD5c3NrpnUsTtb97Fdevg
     key: edpktzR9unKcG2XtsArVGNzQkrkUvbV3KAyWmX8XAsYFBLXwb1MicW
     type: public
-    is_bootstrap_baker_account: true
+    is_bootstrap_baker_account: false
     bootstrap_balance: "370000000000"
   ecadlabs:
     # tz1ck3EJwzFpbLVmXVuEn5Ptwzc6Aj14mHSH
