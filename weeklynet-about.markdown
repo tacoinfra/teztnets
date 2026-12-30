@@ -8,12 +8,12 @@ A testnet that restarts every Wednesday launched from tezos/tezos master branch.
 
 | | |
 |-------|---------------------|
-| Public RPC endpoints | [https://rpc.weeklynet-2026-12-23.teztnets.com](https://rpc.weeklynet-2026-12-23.teztnets.com/chains/main/chain_id)<br/> |
-| Full network name | `TEZOS-WEEKLYNET-2026-12-23T00:00:00.000Z` |
-| Tezos docker build | [tezos/tezos:master_d90b68cc_20261222141420](https://hub.docker.com/r/tezos/tezos/tags?page=1&ordering=last_updated&name=master_d90b68cc_20261222141420) |
-| Activated on | 2026-12-23T00:00:00.000Z |
+| Public RPC endpoints | [https://rpc.weeklynet-2026-12-30.teztnets.com](https://rpc.weeklynet-2026-12-30.teztnets.com/chains/main/chain_id)<br/> |
+| Full network name | `TEZOS-WEEKLYNET-2026-12-30T00:00:00.000Z` |
+| Tezos docker build | [tezos/tezos:master_3a99dd82_20261228134255](https://hub.docker.com/r/tezos/tezos/tags?page=1&ordering=last_updated&name=master_3a99dd82_20261228134255) |
+| Activated on | 2026-12-30T00:00:00.000Z |
 | Rolling Snapshot | [Weeklynet snapshot](https://snapshots.tzinit.org/weeklynet/rolling) |
-| Faucet | [Weeklynet faucet](https://faucet.weeklynet-2026-12-23.teztnets.com) |
+| Faucet | [Weeklynet faucet](https://faucet.weeklynet-2026-12-30.teztnets.com) |
 
 
 
@@ -30,7 +30,7 @@ A testnet that restarts every Wednesday launched from tezos/tezos master branch.
 To join Weeklynet with docker, open a shell in the container:
 
 ```
-docker run -it --entrypoint=/bin/sh tezos/tezos:master_d90b68cc_20261222141420
+docker run -it --entrypoint=/bin/sh tezos/tezos:master_3a99dd82_20261228134255
 ```
 
 
@@ -42,7 +42,7 @@ docker run -it --entrypoint=/bin/sh tezos/tezos:master_d90b68cc_20261222141420
 cd
 git clone git@gitlab.com:tezos/tezos.git
 cd tezos
-git checkout d90b68cc
+git checkout 3a99dd82
 opam init # if this is your first time using OPAM
 make build-deps
 eval $(opam env)
@@ -55,7 +55,7 @@ export PATH=$HOME/tezos:$PATH
 Run the following commands:
 
 ```
-octez-node config init --network https://teztnets.com/weeklynet-2026-12-23
+octez-node config init --network https://teztnets.com/weeklynet-2026-12-30
 
 ```
 
@@ -88,8 +88,8 @@ The DAL nodes are accessible with the following endpoints:
 
 | | RPC | P2P Endpoint |
 |------------|---------|--------------|
-| DAL Bootstrap | [Link](https://dal-bootstrap-rpc.weeklynet-2026-12-23.teztnets.com/p2p/gossipsub/scores) | `dal.weeklynet-2026-12-23.teztnets.com:11732` |
-| DAL Teztnets Attester | [Link](https://dal-attester-rpc.weeklynet-2026-12-23.teztnets.com/p2p/gossipsub/scores) | `dal1.weeklynet-2026-12-23.teztnets.com:11732` |
+| DAL Bootstrap | [Link](https://dal-bootstrap-rpc.weeklynet-2026-12-30.teztnets.com/p2p/gossipsub/scores) | `dal.weeklynet-2026-12-30.teztnets.com:11732` |
+| DAL Teztnets Attester | [Link](https://dal-attester-rpc.weeklynet-2026-12-30.teztnets.com/p2p/gossipsub/scores) | `dal1.weeklynet-2026-12-30.teztnets.com:11732` |
 
 
 For more info, read this [blog post from Nomadic Labs](https://research-development.nomadic-labs.com/data-availability-layer-tezos.html).
